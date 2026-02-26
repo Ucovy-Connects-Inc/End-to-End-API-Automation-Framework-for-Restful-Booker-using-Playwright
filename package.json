@@ -1,0 +1,23 @@
+{
+  "name": "implement-end-to-end-api-and-ui-automation-framework-for-restful-booker-using-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RajeshUcovy/Implement-End-to-End-API-and-UI-Automation-Framework-for-Restful-Booker-using-Playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RajeshUcovy/Implement-End-to-End-API-and-UI-Automation-Framework-for-Restful-Booker-using-Playwright/issues"
+  },
+  "homepage": "https://github.com/RajeshUcovy/Implement-End-to-End-API-and-UI-Automation-Framework-for-Restful-Booker-using-Playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3"
+  }
+}
